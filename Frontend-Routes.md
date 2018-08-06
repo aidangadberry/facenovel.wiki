@@ -1,33 +1,33 @@
 Component Structure:
 
-* Root
-  * App
-    * NavBar
+* `Root`
+  * `App`
+    * `NavBar`
     * (main component)
 
 The following routes will determine what gets displayed in the main component:
 
 * `/` (when logged in)
-  * LeftNavigationContainer
-  * NewsFeed
-  * ChatSidebar
+  * `LeftNavigationContainer`
+  * `NewsFeed`
+  * `ChatSidebar`
 
 * `/` (when logged out)
-  * LoginNavBar
-  * SignupForm
+  * `LoginNavBar`
+  * `SignupForm`
 
 * `/:user_url`
-  * UsersContainer
-    * CoverPhoto
-    * ProfilePicture
-    * UserNavigation
-    * TimelineComponent
+  * `UsersContainer`
+    * `CoverPhoto`
+    * `ProfilePicture`
+    * `UserNavigation`
+    * `TimelineComponent`
 
 * `/:user_url/about`
-  * AboutComponent
+  * `AboutComponent`
 
 * `/:user_url/friends`
-  * FriendsComponent
+  * `FriendsComponent`
 
 * `/:user_url/photos`
-  * PhotosComponent
+  * `PhotosComponent`
