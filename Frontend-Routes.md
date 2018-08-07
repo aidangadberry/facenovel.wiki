@@ -16,18 +16,18 @@ The following routes will determine what gets displayed in the main component:
   * `LoginNavBar`
   * `SignupForm`
 
-* `/:user_url`
+* `/:userUrl`
   * `UsersContainer`
     * `CoverPhoto`
     * `ProfilePicture`
     * `UserNavigation`
     * `TimelineComponent`
 
-* `/:user_url/about`
+* `/:userUrl/about`
   * `AboutComponent`
 
-* `/:user_url/friends`
+* `/:userUrl/friends`
   * `FriendsComponent`
 
-* `/:user_url/photos`
+* `/:userUrl/photos`
   * `PhotosComponent`
