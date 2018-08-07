@@ -10,8 +10,7 @@
         user_url: 'aidangadberry',
         birthday: '10/26/1995',
         sex: 'M'
-        password_digest: '$2a$10$D4CTTA6s4',
-        session_token: 'Opfwuwm27BR1trzp',
+        password_digest: '$2a$10$D4CTTA6s4'
       },
       2: {
         id: 2,
@@ -21,8 +20,7 @@
         email: 'sjosefovic0@yahoo.com',
         birthday: '5/16/1998',
         sex: 'F',
-        password_digest: '0f6db7346ecfa426',
-        session_token: '2613e5c7a403baf4'
+        password_digest: '0f6db7346ecfa426'
       },
       3: {
         id: 3,
@@ -31,8 +29,7 @@
         email: 'billston1@pacbell.net',
         birthday: '7/22/1992',
         sex: 'M',
-        password_digest: '2Ze6mbuFrrLFj8Hj',
-        session_token: '30JQMU5tncs4Bdp3'
+        password_digest: '2Ze6mbuFrrLFj8Hj'
       }
     },
     friends: {
@@ -118,7 +115,7 @@
     }
   },
   ui: {
-    
+
   },
   session: {
     current_user_id: 1,
