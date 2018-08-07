@@ -14,8 +14,7 @@
 | `created_at`  | datetime      | not null
 | `updated_at`  | datetime      | not null
 
-> **Note: For testing purposes, only email and password are**
-> **required for user creation. If the name inputs are not filled in, Faker will generate a random name for the user**
+> **Note: For testing purposes, only email and password are <br/> required for user creation. If the name inputs are not filled <br/> in, Faker will generate a random name for the user**
 
 ## `friends`
 
