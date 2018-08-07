@@ -4,15 +4,17 @@
 | ------------- |---------------| ------
 | `id`          | integer       | not null, primary key
 | `email`       | string        | not null, unique, indexed
-| `fname`       | string        | not null
-| `lname`       | string        | not null
+| `fname`       | string        | optional
+| `lname`       | string        | optional
 | `user_url`    | string        | optional, unique, indexed
 | `birthday`    | date          | optional
 | `sex`         | string        | optional
 | `password_digest` | string    | not null
-| `session_token` | string      | not null, unique
+| `session_token` | string      | not null, unique, indexed
 | `created_at`  | datetime      | not null
 | `updated_at`  | datetime      | not null
+
+> **Note: For testing purposes, only email and password are required for user creation. If the name inputs are not filled in, Faker will generate a random name for the user**
 
 ## `friends`
 
@@ -20,7 +22,7 @@
 | ------------- |---------------| ------
 | `id`          | integer       | not null, primary key
 | `requesting_id`     | integer       | not null, foreign key, indexed
-| `receiving_id` | integer    | not null, foreign key, indexed
+| `requested_id` | integer    | not null, foreign key, indexed
 | `accepted`    | boolean      | not null, default: false
 | `created_at`  | datetime      | not null
 | `updated_at`  | datetime      | not null
