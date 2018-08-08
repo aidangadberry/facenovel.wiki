@@ -13,18 +13,18 @@
       },
       2: {
         id: 2,
-        userUrl: 'sjosefovic'
+        email: 'sjosefovic0@yahoo.com',
         fname: 'Sarah',
         lname: 'Josefovic',
-        email: 'sjosefovic0@yahoo.com',
+        userUrl: 'sjosefovic',
         birthday: '5/16/1998',
         sex: 'F'
       },
       3: {
         id: 3,
+        email: 'billston1@pacbell.net',
         fname: 'Blayne',
         lname: 'Illston',
-        email: 'billston1@pacbell.net',
         birthday: '7/22/1992',
         sex: 'M'
       }
