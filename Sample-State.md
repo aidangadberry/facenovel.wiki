@@ -33,19 +33,19 @@
       1: {
         id: 1,
         requestingId: 1,
-        receivingId: 2,
+        requestedId: 2,
         accepted: false
       },
       2: {
         id: 2,
         requestingId: 3,
-        receivingId: 1,
+        requestedId: 1,
         accepted: true
       },
       3: {
         id: 3,
         requestingId: 2,
-        receivingId: 3,
+        requestedId: 3,
         accepted: true
       }
     },
