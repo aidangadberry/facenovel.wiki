@@ -1,4 +1,4 @@
-Facebook Clone, a Facebook clone, is a social media application that allows users to add friends, make posts, post on their friends' walls, and comment on posts
+Facenovel, a Facebook clone, is a social media application that allows users to add friends, make posts, post on their friends' walls, and comment on posts
 
 ### 1. New account creation, login, and guest/demo login (2 days)
   * Users can sign up, log in, and log out
