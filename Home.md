@@ -1,6 +1,6 @@
 ## Welcome to the facebook-clone wiki!
 
-* [Live Site](#)
+* [Live Site](https://facenovel.herokuapp.com/#/)
 
 Facebook Clone, a Facebook clone, is a social media application that allows users to add friends, make posts, post on their friends' walls, and comment on posts
 
