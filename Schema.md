@@ -6,7 +6,7 @@
 | `email`       | string        | not null, unique, indexed
 | `fname`       | string        | optional
 | `lname`       | string        | optional
-| `user_url`    | string        | optional, unique, indexed
+| `user_url`    | string        | not null, unique, indexed
 | `birthday`    | date          | optional
 | `sex`         | string        | optional
 | `password_digest` | string    | not null
