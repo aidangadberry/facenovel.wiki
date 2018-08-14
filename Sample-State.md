@@ -29,6 +29,10 @@
         sex: 'M'
       }
     },
+    userUrls: {
+      'aidangadberry': 1,
+      'sjosefovic': 2
+    },
     friends: {
       1: {
         id: 1,
