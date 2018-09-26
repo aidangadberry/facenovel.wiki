@@ -19,11 +19,8 @@ Facenovel, a Facebook clone, is a social media application that allows users to 
   * Users can approve or deny a friend request
   * Users can view additional information on their friends' profiles
 
-### 6. Comments/Wall Posts (3 days)
-  * Users can comment on their own or their friends' posts
-  * Users can reply to comments
-  * Users can edit their comments
-  * Users can delete their comments
+### 6. Wall Posts (3 days)
+  * Users can post on their own wall / home page
   * Users can post on their friends' walls
   * Users can edit their posts
   * Users can delete their posts
@@ -32,37 +29,35 @@ Facenovel, a Facebook clone, is a social media application that allows users to 
   * All posts made by a user and a user's friends appear on their news feed
   * News Feed posts are ordered chronologically
 
+### 8. Comments (2 days)
+  * Users can comment on their own or their friends' posts
+  * Users can reply to comments
+  * Users can edit their comments
+  * Users can delete their comments
+
 #### Future Features
 ---
 
-### 8. Likes (1 day)
+### 9. Likes (1 day)
   * Users can like a post
   * Users can like a comment
   * Users can remove a like
   * Posts and comments display their number of likes
 
-### 9. Notifications (1 day)
+### 10. Notifications (1 day)
   * Users are notified when a friend comments on one of their posts
   * Users are notified when a friend replies to one of their comments
   * Users are notified when a friend posts on their wall
   * Users are notified when a friend comments on a post that they have also commented on
   * Users are notified when a friend likes one of their posts or comments
 
-### 10. User Search (1 day)
+### 11. User Search (1 day)
   * Users can use the search bar to find other users
   * A user's relevant friends appear higher in the search result list
   * Clicking on a search result navigates to that user's profile
 
-### 11. Pictures/Albums (2 days)
+### 12. Pictures/Albums (2 days)
   * Users can make posts that include a picture
   * Users can create albums on their profile
   * Users can add pictures to their albums
   * Users can remove pictures from their albums
-
-### 12. Messaging (2 days)
-  * Users can message their friends
-  * Users can use the chat sidebar to open a message box
-  * The relevant message box pops up when a user receives a message
-  * Message boxes contain the entire chat history of conversation between relevant users
-  * Users can create group chats
-  * Users can add/remove people to/from a group chat
