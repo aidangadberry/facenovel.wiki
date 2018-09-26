@@ -57,16 +57,19 @@
       1: {
         id: 1,
         authorId: 2,
+        recipientId: 2,
         body: 'Sometimes it is better to just walk away from things and go back to them later when you’re in a better frame of mind.'
       },
       2: {
         id: 2,
         authorId: 3,
+        recipientId: 1
         body: 'Everyone was busy, so I went to the movie alone.'
       },
       3: {
         id: 3,
         authorId: 1,
+        recipientId: 1,
         body: 'Writing a list of random sentences is harder than I initially thought it would be'
       }
     },
