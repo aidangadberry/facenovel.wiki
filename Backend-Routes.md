@@ -7,7 +7,7 @@
 ### `users`
 
 * `GET /api/users` - returns all users for User Search feature
-* `GET /api/user/:id` - returns user info for Profile Page View
+* `GET /api/users/:id` - returns user info for Profile Page View
 * `POST /api/users` - sign up
 
 ### `session`
@@ -24,7 +24,7 @@
 ### `posts`
 
 * `GET /api/posts` - return all posts limited by friends relation
-* `GET /api/:user_id/posts` - return all posts made by a user
+* `GET /api/users/:user_id/posts` - return all posts made by a user
 * `GET /api/posts/:id` - return a post
 * `POST /api/posts` - create a new post
 * `PATCH /api/posts/:id` - edit a post
@@ -33,21 +33,21 @@
 ### `comments`
 
 * `GET /api/comments/:id` - return a comment
-* `GET /api/:post_id/comments` - return all comments on a post
-* `POST /api/:post_id/comments` - comment on a post
-* `POST /api/:comment_id/comments` - reply to a comment
+* `GET /api/posts/:post_id/comments` - return all comments on a post
+* `POST /api/posts/:post_id/comments` - comment on a post
+* `POST /api/comments/:comment_id/comments` - reply to a comment
 
 ### `likes`
 
-* `GET /api/:post_id/likes` - return all likes for a post
-* `GET /api/:comment_id/likes` - return all likes for a comment
+* `GET /api/posts/:post_id/likes` - return all likes for a post
+* `GET /api/comments/:comment_id/likes` - return all likes for a comment
 * `POST /api/comments` - like a post or a comment
 * `DELETE /api/comments/:id` - remove a like
 
 ### `photos`
 
 * `GET /api/photos/:id` - return a photo
-* `GET /api/:user_id/photos` - return a user's photos
+* `GET /api/users/:user_id/photos` - return a user's photos
 * `POST /api/photos` - add a photo
 * `PATCH /api/photos/:id` - edit a photo
 * `DELETE /api/photos/:id` - remove a photo
