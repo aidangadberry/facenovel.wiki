@@ -36,6 +36,8 @@
 * `GET /api/posts/:post_id/comments` - return all comments on a post
 * `POST /api/posts/:post_id/comments` - comment on a post
 * `POST /api/comments/:comment_id/comments` - reply to a comment
+* `PATCH /api/comments/:id` - edit a comment
+* `DELETE /api/comments/:id` - delete a comment
 
 ### `likes`
 
